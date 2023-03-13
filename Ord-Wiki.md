@@ -22,8 +22,8 @@ nohup ./electrs -vvvv   --network regtest --jsonrpc-import &
 cd ~/mempool/docker
 sudo docker-compose up -d
 ```
-
 replace rpc port in docker-compose.yml
+> Notice: acturelly the "BACKEND": "electrum" config should be used
 first time db error: `rm ~/mempool/docker/mysql/data/*`
 
 ### full [blockstream_explorer](https://github.com/blockstream/esplora/blob/master/API.md):
