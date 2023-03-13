@@ -8,7 +8,7 @@
 sudo snap install docker
 sudo docker run hello-world
 ```
-### electrs indexing:
+### [electrs indexing](https://github.com/Blockstream/electrs):
 
 ```
 cargo build -r --target x86_64-unknown-linux-musl --config target.x86_64-unknown-linux-musl.linker=\"x86_64-unknown-linux-musl-gcc\"
@@ -16,7 +16,7 @@ cd /home/cjf
 nohup ./electrs -vvvv   --network regtest --jsonrpc-import &
 ```
 
-### mempool exploer + electrs backend:
+### [mempool explorer](https://github.com/mempool/mempool) + electrs backend:
 
 ```
 cd ~/mempool/docker
@@ -26,7 +26,7 @@ sudo docker-compose up -d
 replace rpc port in docker-compose.yml
 first time db error: `rm ~/mempool/docker/mysql/data/*`
 
-### full blockstream_exploer:
+### full [blockstream_explorer](https://github.com/blockstream/esplora/blob/master/API.md):
 ```
 sudo docker pull blockstream/esplora
 sudo docker run -p 50001:50001 -p 8094:80 \
