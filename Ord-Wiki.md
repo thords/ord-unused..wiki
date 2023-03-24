@@ -1,7 +1,13 @@
 #### error: Manual upgrade required. Expected file format version 109, but file is version 107
 [mac ord index issue](https://github.com/casey/ord/issues/1623#issuecomment-1452599236)
 
+##ord
+### regtest
+
 regtest: nohup ./ord_exe -r --index-sats --data-dir /mnt/disks/MOUNT_DIR/ord server --http-port 7003 &
+### testnet
+ord_exe -t --index-sats --data-dir /data/ord/data --cookie-file ~/.bitcoin/.cookie server --http-port 7003
+
 ### [bidcoin core download page!](https://bitcoincore.org/en/download/)
 [teaweb](https://teaos.cn/) used for reverse proxy: bitcoind rpc port **80**
 ## regtest docker build
