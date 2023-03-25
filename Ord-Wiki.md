@@ -51,7 +51,8 @@ nohup ./electrs -vvvv   --network regtest --cookie 'btc:AaAC6QHHktRkQuXBWWlkfyOG
 CHAIN_TXS_PER_PAGE MAX_MEMPOOL_TXS changed to 10000
 
 ```
-rpc: http://34.96.255.124:3001/blocks/1
+teaweb reverse proxy
+rpc: http://34.96.255.124:3002/blocks/1
 ```
 
 ### [mempool explorer](https://github.com/mempool/mempool) + electrs backend:
