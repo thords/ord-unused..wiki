@@ -7,6 +7,7 @@
 regtest: nohup ./ord_exe -r --index-sats --data-dir /mnt/disks/MOUNT_DIR/ord server --http-port 7003 &
 ### testnet
 ord_exe -t --index-sats --data-dir /data/ord/data --cookie-file ~/.bitcoin/.cookie server --http-port 7003
+rm /data/ord/data/index.redb
 
 ## teaweb
 teaweb start
