@@ -46,7 +46,11 @@ sudo docker run hello-world
 cargo build -r --target x86_64-unknown-linux-musl --config target.x86_64-unknown-linux-musl.linker=\"x86_64-unknown-linux-musl-gcc\"
 cd /home/cjf
 nohup ./electrs -vvvv   --network regtest --cookie 'btc:AaAC6QHHktRkQuXBWWlkfyOGQX4SoY_M1XtkqB5uPrs=' --jsonrpc-import &
+```
+> src/rest.rs
+CHAIN_TXS_PER_PAGE MAX_MEMPOOL_TXS changed to 10000
 
+```
 rpc: http://34.96.255.124:3001/blocks/1
 ```
 
