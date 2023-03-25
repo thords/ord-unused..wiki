@@ -5,6 +5,30 @@
 ### regtest
 
 regtest: nohup ./ord_exe -r --index-sats --data-dir /mnt/disks/MOUNT_DIR/ord server --http-port 7003 &
+
+## teaweb
+teaweb start
+
+mongod -f /etc/mongod.conf
+
+```
+processManagement:
+--
+fork: true
+net:
+bindIp: localhost
+port: 27017
+storage:
+dbPath: /var/lib/mongo
+systemLog:
+destination: file
+path: "/var/log/mongodb/mongod.log"
+logAppend: true
+storage:
+journal:
+enabled: true
+```
+
 ### testnet
 ord_exe -t --index-sats --data-dir /data/ord/data --cookie-file ~/.bitcoin/.cookie server --http-port 7003
 
