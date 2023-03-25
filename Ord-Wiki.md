@@ -8,6 +8,7 @@ regtest: nohup ./ord_exe -r --index-sats --data-dir /mnt/disks/MOUNT_DIR/ord ser
 ### testnet
 ord_exe -t --index-sats --data-dir /data/ord/data --cookie-file ~/.bitcoin/.cookie server --http-port 7003
 
+
 ### [bidcoin core download page!](https://bitcoincore.org/en/download/)
 [teaweb](https://teaos.cn/) used for reverse proxy: bitcoind rpc port **80**
 ## regtest docker build
@@ -21,7 +22,7 @@ sudo docker run hello-world
 ```
 cargo build -r --target x86_64-unknown-linux-musl --config target.x86_64-unknown-linux-musl.linker=\"x86_64-unknown-linux-musl-gcc\"
 cd /home/cjf
-nohup ./electrs -vvvv   --network regtest --jsonrpc-import &
+nohup ./electrs -vvvv   --network regtest --cookie 'btc:AaAC6QHHktRkQuXBWWlkfyOGQX4SoY_M1XtkqB5uPrs=' --jsonrpc-import &
 ```
 
 ### [mempool explorer](https://github.com/mempool/mempool) + electrs backend:
