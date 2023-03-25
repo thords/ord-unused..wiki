@@ -23,6 +23,8 @@ sudo docker run hello-world
 cargo build -r --target x86_64-unknown-linux-musl --config target.x86_64-unknown-linux-musl.linker=\"x86_64-unknown-linux-musl-gcc\"
 cd /home/cjf
 nohup ./electrs -vvvv   --network regtest --cookie 'btc:AaAC6QHHktRkQuXBWWlkfyOGQX4SoY_M1XtkqB5uPrs=' --jsonrpc-import &
+
+rpc: http://34.96.255.124:3001/blocks/1
 ```
 
 ### [mempool explorer](https://github.com/mempool/mempool) + electrs backend:
