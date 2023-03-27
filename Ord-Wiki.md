@@ -7,6 +7,8 @@
 regtest: nohup ./ord_exe -r --index-sats --data-dir /mnt/disks/MOUNT_DIR/ord server --http-port 7003 &
 ### testnet
 ord_exe -t --index-sats --data-dir /data/ord/data --cookie-file ~/.bitcoin/.cookie server --http-port 7003
+### mainet
+ord_exe --index-sats --data-dir /data/ord/data --cookie-file /data/ord/.cookie server --http-port 7003
 
 rm /data/ord/data/index.redb
 
@@ -47,6 +49,7 @@ sudo docker run hello-world
 cargo build -r --target x86_64-unknown-linux-musl --config target.x86_64-unknown-linux-musl.linker=\"x86_64-unknown-linux-musl-gcc\"
 cd /home/cjf
 nohup ./electrs -vvvv   --network regtest --cookie 'btc:AaAC6QHHktRkQuXBWWlkfyOGQX4SoY_M1XtkqB5uPrs=' --jsonrpc-import &
+electrs -vvvv --cookie 'btc:AaAC6QHHktRkQuXBWWlkfyOGQX4SoY_M1XtkqB5uPrs=' --jsonrpc-import 
 ```
 > src/rest.rs
 CHAIN_TXS_PER_PAGE MAX_MEMPOOL_TXS changed to 10000
