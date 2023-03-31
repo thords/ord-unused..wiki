@@ -15,25 +15,26 @@ rm /data/ord/data/index.redb
 
 ## teaweb
 teaweb start
-
+### regtest
+mongod -f /home/cjf/mongodb/mongod.conf
+### mainnet
 mongod -f /etc/mongod.conf
 
 ```
 processManagement:
 --
-fork: true
+  fork: true
 net:
-bindIp: localhost
-port: 27017
+  bindIp: localhost
+  port: 27017
 storage:
-dbPath: /var/lib/mongo
+  dbPath: /var/lib/mongo
 systemLog:
-destination: file
-path: "/var/log/mongodb/mongod.log"
-logAppend: true
-storage:
+  destination: file
+  path: "/var/log/mongodb/mongod.log"
+  logAppend: true
 journal:
-enabled: true
+  enabled: true
 ```
 
 ### [bidcoin core download page!](https://bitcoincore.org/en/download/)
