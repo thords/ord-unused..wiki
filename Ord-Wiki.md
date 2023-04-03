@@ -62,7 +62,7 @@ rpc: http://34.96.255.124:3002/blocks/1
 ```
 
 ### [mempool explorer](https://github.com/mempool/mempool) + electrs backend:
-
+[docker内部连接宿主机的localhost](https://bobcares.com/blog/connect-to-localhost-from-within-a-docker-container/)
 ```
 cd ~/mempool/docker
 sudo docker-compose up -d
