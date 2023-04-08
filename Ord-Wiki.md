@@ -10,7 +10,7 @@ regtest: nohup ./ord_exe -r --index-sats --data-dir /mnt/disks/MOUNT_DIR/ord ser
 ### testnet
 ord_exe -t --index-sats --data-dir /data/ord/data --cookie-file ~/.bitcoin/.cookie server --http-port 7003
 ### mainet
-ord_exe --index-sats --data-dir /data/ord/data --cookie-file /data/ord/.cookie server --height-limit 784430 --http-port 7003
+ord_exe --index-sats --data-dir /data/ord/data --cookie-file /data/ord/.cookie --height-limit 784430 server  --http-port 7003
 
 ord_exe --data-dir /data/ord/data --cookie-file /data/ord/.cookie server --http-port 7003
 
