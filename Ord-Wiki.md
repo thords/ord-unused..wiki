@@ -1,6 +1,10 @@
 #### error: Manual upgrade required. Expected file format version 109, but file is version 107
 [mac ord index issue](https://github.com/casey/ord/issues/1623#issuecomment-1452599236)
 
+## bitcoind
+- ord一次会消耗多个bitcoind的进程，即使改了bitcoin的rpc连接数也没用
+- bitocoind在外网连接时需要配置`rpcbind=0.0.0.0`否则会连接不上，在配置`rpcallowip`就可以了
+
 ## file sync
 `rsync -avz --progress /data/elrs/  /dat/elrs`
 ## ord
