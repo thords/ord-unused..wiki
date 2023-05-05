@@ -53,7 +53,7 @@ sudo snap install docker
 sudo docker run hello-world
 ```
 ### [electrs indexing](https://github.com/Blockstream/electrs):
-
+electrs在首次index compacting的时候需要很大的内存(64g)及两倍的磁盘容量，并且中间可能会把bitcoind卡死。必须使用SSD,indexing时间约为3h。
 ```
 cargo build -r --target x86_64-unknown-linux-musl --config target.x86_64-unknown-linux-musl.linker=\"x86_64-unknown-linux-musl-gcc\"
 cd /home/cjf
